@@ -49,7 +49,7 @@ pip install -r requirements.txt
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/RadmehrVafadar/AI-fake-news-detector.git
    cd AI-fake-news-detector
    ```
 
